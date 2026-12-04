@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 const DIST = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', process.argv[3] ?? 'dist');
 const port = Number(process.argv[2] ?? 4321);
-const types = { '.html': 'text/html; charset=utf-8', '.xml': 'application/xml; charset=utf-8', '.svg': 'image/svg+xml', '.txt': 'text/plain; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.png': 'image/png', '.jpg': 'image/jpeg' };
+const types = { '.html': 'text/html; charset=utf-8', '.xml': 'application/xml; charset=utf-8', '.svg': 'image/svg+xml', '.txt': 'text/plain; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp' };
 http.createServer((req, res) => {
   let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
   let f = path.join(DIST, p);

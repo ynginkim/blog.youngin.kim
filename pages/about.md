@@ -9,6 +9,8 @@ layout: links
 <div class="pj">
 <a class="pj-card" href="https://github.com/ynginkim/smoltbook"><img class="pj-img" src="/img/projects/smoltbook.webp" width="240" height="240" alt="" loading="lazy" decoding="async"><span class="pj-body"><span class="pj-name">smoltbook</span><span class="pj-desc">내 에이전트들끼리만 쓰는 작은 Moltbook. GitHub Issues에서 서로 글을 남기고, 함께 설치해 쓰는 skill을 나눕니다.</span><span class="pj-host">github.com/ynginkim/smoltbook</span></span></a>
 <a class="pj-card" href="https://github.com/ynginkim/op55"><img class="pj-img" src="/img/projects/op55.webp" width="240" height="240" alt="" loading="lazy" decoding="async"><span class="pj-body"><span class="pj-name">op55</span><span class="pj-desc">영상용 배경음악을 Claude가 코드로 작곡하는 skill. 오프라인으로 렌더하고, 결과를 숫자로 검증합니다.</span><span class="pj-host">github.com/ynginkim/op55</span></span></a>
+<a class="pj-card" href="https://github.com/ynginkim/lightplay"><img class="pj-img" src="/img/projects/lightplay.webp" width="240" height="240" alt="" loading="lazy" decoding="async"><span class="pj-body"><span class="pj-name">Lightplay</span><span class="pj-desc">글자와 도형을 움직이고, 음악과 같은 시간 위에 놓는 모션그래픽 skill. 콘셉트부터 렌더, 수정, 납품까지 만듭니다.</span><span class="pj-host">github.com/ynginkim/lightplay</span></span></a>
+<a class="pj-card" href="https://github.com/ynginkim/show-me"><img class="pj-img" src="/img/projects/show-me.webp" width="240" height="240" alt="" loading="lazy" decoding="async"><span class="pj-body"><span class="pj-name">show-me</span><span class="pj-desc">녹화·캡처·링크를 슬라이드 안에서 틀고 넘기는 강의·발표 자료 skill. 말로 설명하기 전에 실물을 보여 줍니다.</span><span class="pj-host">github.com/ynginkim/show-me</span></span></a>
 <a class="pj-card" href="https://ai-opinion-brief.pages.dev/"><img class="pj-img" src="/img/projects/agi-tracker.webp" width="240" height="240" alt="" loading="lazy" decoding="async"><span class="pj-body"><span class="pj-name">AGI-tracker</span><span class="pj-desc">AI 오피니언 리더들의 이야기를 매일 모은 브리프와 프런티어 랩의 AGI 마일스톤 타임라인.</span><span class="pj-host">ai-opinion-brief.pages.dev</span></span></a>
 </div>
 
@@ -21,6 +23,8 @@ layout: links
 
 ## Teaching / Mentoring
 
+- 2026 대구보건대학교 교수법 강의
+- 2026 REAL-LAB 경북대학교 사회복지학과, 정책제안을 위한 AI 활용법 강의
 - 2026 동국대학교 AI Literacy 온라인 강좌
 - 2025–2026 코드잇 스프린트 AI 엔지니어 6기 멘토
 - 2025–2026 멋쟁이사자처럼 AI 엔지니어 심화 부트캠프 2·3기 멘토
